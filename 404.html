@@ -2,16 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>MBA Finance Guide</title>
-  <script>
-    // SPA redirect for GitHub Pages
-    // Stores the full path and redirects to index.html which restores the section
-    var path = window.location.pathname;
-    var search = window.location.search;
-    var hash = window.location.hash;
-    sessionStorage.setItem('spa_redirect', path + search + hash);
-    window.location.replace('/');
-  </script>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page Not Found | MBA Finance Guide</title>
+  <link rel="icon" type="image/png" href="/logo/favicon.png">
+  <link rel="stylesheet" href="/styles.css">
 </head>
-<body></body>
+<body style="background:var(--cream)">
+  <main style="max-width:640px;margin:0 auto;padding:96px 24px;text-align:center">
+    <a href="/"><img src="/logo/logo.png" alt="MBA Finance Guide" width="200" height="56"></a>
+    <h1 style="font-family:'Playfair Display',serif;color:var(--navy);margin:32px 0 12px">Page not found</h1>
+    <p style="color:var(--text2);margin-bottom:28px">The page you are looking for does not exist or has moved. Try one of these sections instead:</p>
+    <p style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center">
+      <a href="/">Home</a>
+      <a href="/programas/">MBA Programs</a>
+      <a href="/carreras/">Careers &amp; Salaries</a>
+      <a href="/tecnico/">Technical Finance</a>
+      <a href="/preparacion/">GMAT Prep</a>
+      <a href="/calculator/">ROI Calculator</a>
+    </p>
+  </main>
+</body>
 </html>

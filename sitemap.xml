@@ -4,7 +4,7 @@
   <!-- ══ HOMEPAGE ══ -->
   <url>
     <loc>https://mbafinanceguide.com/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,63 +12,51 @@
   <!-- ══ MAIN SECTIONS ══ -->
   <url>
     <loc>https://mbafinanceguide.com/programas/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/carreras/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/tecnico/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/preparacion/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mbafinanceguide.com/markets/</loc>
-    <lastmod>2026-07-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mbafinanceguide.com/aggregator/</loc>
-    <lastmod>2026-07-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
   </url>
 
   <!-- ══ TOOLS ══ -->
   <url>
     <loc>https://mbafinanceguide.com/calculator/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/glosario/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/comparador/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/quiz/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -76,25 +64,25 @@
   <!-- ══ SITE PAGES ══ -->
   <url>
     <loc>https://mbafinanceguide.com/sobre/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/contacto/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/privacidad/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/cookies/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -102,49 +90,49 @@
   <!-- ══ MBA PROGRAMS ══ -->
   <url>
     <loc>https://mbafinanceguide.com/best-mba-programs-investment-banking-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/harvard-mba-vs-wharton-mba-finance-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/harvard-mba-curriculum-2026/</loc>
-    <lastmod>2026-05-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/wharton-mba-curriculum-2026/</loc>
-    <lastmod>2026-05-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/finance-mba-programs-wall-street-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/is-mba-worth-it-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/mba-worth-it-age-of-ai-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/mba-vs-master-in-finance-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -152,25 +140,25 @@
   <!-- ══ MBA ADMISSIONS ══ -->
   <url>
     <loc>https://mbafinanceguide.com/mba-application-strategy-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/mba-admissions-consulting-worth-it-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/deferred-mba-programs-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/gmat-study-plan-700-score-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -178,73 +166,73 @@
   <!-- ══ FINANCE CAREERS ══ -->
   <url>
     <loc>https://mbafinanceguide.com/investment-banking-recruiting-guide-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/private-equity-careers-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/hedge-fund-careers-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/venture-capital-careers-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/consulting-vs-investment-banking-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/consulting-layoffs-mba-worth-it-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/mergers-acquisitions-careers-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/asset-management-careers-mba-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/wall-street-salaries-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/best-finance-careers-college-students-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/best-finance-internships-college-students-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/cfa-vs-mba-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -252,7 +240,7 @@
   <!-- ══ MBA ADMISSIONS PROFILE ══ -->
   <url>
     <loc>https://mbafinanceguide.com/strong-mba-application-profile-2026/</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -260,7 +248,7 @@
   <!-- ══ MBA CAREER CHANGE ══ -->
   <url>
     <loc>https://mbafinanceguide.com/mba-career-change-guide-2026/</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -268,7 +256,7 @@
   <!-- ══ MBA FINANCE CAREERS 2026 ══ -->
   <url>
     <loc>https://mbafinanceguide.com/mba-finance-careers-2026/</loc>
-    <lastmod>2026-07-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -276,7 +264,7 @@
   <!-- ══ IB INTERNSHIP CONVERSION ══ -->
   <url>
     <loc>https://mbafinanceguide.com/how-to-convert-ib-internship-to-full-time-offer/</loc>
-    <lastmod>2026-07-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -284,7 +272,7 @@
   <!-- ══ PE ON-CYCLE RECRUITING 2026 ══ -->
   <url>
     <loc>https://mbafinanceguide.com/private-equity-on-cycle-recruiting-2026/</loc>
-    <lastmod>2026-07-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -292,7 +280,7 @@
   <!-- ══ IB ACCEPTANCE RATES 2026 ══ -->
   <url>
     <loc>https://mbafinanceguide.com/investment-banking-acceptance-rates-2026/</loc>
-    <lastmod>2026-06-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -300,7 +288,7 @@
   <!-- ══ AI INVESTMENT BANKING ANALYST JOBS 2026 ══ -->
   <url>
     <loc>https://mbafinanceguide.com/ai-investment-banking-analyst-jobs-2026/</loc>
-    <lastmod>2026-06-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -308,7 +296,7 @@
   <!-- ══ MBA APPLICATION DEADLINES 2026-2027 ══ -->
   <url>
     <loc>https://mbafinanceguide.com/mba-application-deadlines-2026-2027/</loc>
-    <lastmod>2026-06-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -316,7 +304,7 @@
   <!-- ══ WHARTON VS BOOTH VS KELLOGG ══ -->
   <url>
     <loc>https://mbafinanceguide.com/wharton-vs-booth-vs-kellogg-finance-2026/</loc>
-    <lastmod>2026-05-23</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -324,7 +312,7 @@
   <!-- ══ MBA JOB PLACEMENT ══ -->
   <url>
     <loc>https://mbafinanceguide.com/mba-job-placement-rates-2026/</loc>
-    <lastmod>2026-05-23</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -332,7 +320,7 @@
   <!-- ══ MBA RESOURCES ══ -->
   <url>
     <loc>https://mbafinanceguide.com/best-mba-finance-resources-2026/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -340,13 +328,13 @@
   <!-- ══ TECHNICAL FINANCE ══ -->
   <url>
     <loc>https://mbafinanceguide.com/financial-modeling-skills-finance-students/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbafinanceguide.com/finance-resume-investment-banking/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
