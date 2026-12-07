@@ -23,3 +23,4 @@ skills-lock.json
 
 # Artículos terminados pendientes de publicar (ver CLAUDE.md)
 borradores/
+.hallmark/

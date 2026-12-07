@@ -72,7 +72,10 @@ comprobar en vivo; borrar `borradores/<slug>/`.
 - **Antes de cada push que toque HTML/CSS**: correr el detector de impeccable y no subir si aparecen hallazgos
   nuevos de `low-contrast`, `marquee`, `pulsing-dot`, `gradient-text` o `side-tab`:
   `sh "$(ls -d ~/.claude/plugins/cache/impeccable/impeccable/*/skills/impeccable/scripts | head -1)/impeccable" detect --no-advisory <archivos>`
-  (línea base 2026-12-07: 214 hallazgos en todo el sitio, solo de marca: crema, eyebrows, sombras navy, focus rings).
+  (línea base 2026-12-07 tras el restyle: 180 hallazgos, 0 de contraste; el resto es de marca: crema, sombras navy).
+- Restyle hallmark (marca conservada): sin eyebrows ni etiquetas en mayúsculas espaciadas, sin emojis como iconos, sin "·" en metadatos
+  ni flechas pegadas a enlaces, contenido visible sin JS (nada con `opacity:0` que dependa de un script), cifras del hero
+  solo verificables. Linter: `node ~/.claude/plugins/cache/hallmark/hallmark/*/hallmark/scripts/sloplint.mjs <archivos> --genre editorial`.
 - Tokens de color: texto dorado sobre fondo claro usa `var(--gold-ink)` (#7D6118), nunca `--gold`/`--gold2`;
   texto secundario `var(--text3)` (#5A6785). Blanco translúcido sobre navy: opacidad ≥ 0.6. Sin animaciones infinitas
   decorativas, sin texto con degradado, sin glow de color.

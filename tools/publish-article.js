@@ -45,11 +45,11 @@ edit('index.html', s => {
         <span class="card-cat">${a.cat}</span>
       </div>
       <div class="card-body">
-        <div class="card-meta"><span>${a.date}</span><span>·</span><span>${a.min} min</span></div>
+        <div class="card-meta"><span>${a.date}</span><span>${a.min} min</span></div>
         <h3><a href="/${a.id}/" >${a.title}</a></h3>
         <p>${a.desc}</p>
         <div class="card-footer">
-          <a href="/${a.id}/" class="read-more" >Read article →</a>
+          <a href="/${a.id}/" class="read-more" >Read article</a>
           <span class="read-time">${a.min} min</span>
         </div>
       </div>
