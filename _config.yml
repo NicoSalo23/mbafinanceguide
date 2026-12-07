@@ -1,0 +1,28 @@
+# GitHub Pages (Jekyll): internal files that must not be published on the site.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - tools
+  - borradores
+  - Articulos
+  - plantilla para crear articulos
+  - node_modules
+  - server.js
+  - package.json
+  - package-lock.json
+  - skills-lock.json
+  - instru.txt
+  - articles-draft.html
+  - articles-humanization.txt
+  - publish-tool.html
+  - add-article-schema.js
+  - add-images.js
+  - create-static-pages.js
+  - extract-articles.js
+  - fix-card-links.js
+  - fix-card-thumbnails.js
+  - fix-section-grids.js
+  - fix-seo-details.js
+  - generate-og-pages.js
+  - rebuild-articles.js
+  - desktop.ini
