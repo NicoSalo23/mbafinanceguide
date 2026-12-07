@@ -53,7 +53,7 @@
   <div style="background:linear-gradient(135deg,var(--navy-deep) 0%,var(--navy-card) 100%);padding:64px 24px 48px;text-align:center;border-bottom:1px solid rgba(201,168,76,.2)">
     <span style="background:var(--gold);color:var(--navy-deep);font-size:11px;font-weight:900;padding:4px 12px;border-radius:20px;;font-family:'DM Sans',sans-serif">Free Quiz</span>
     <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);font-weight:700;margin:16px 0 12px;line-height:1.2;color:var(--white)">IB &amp; GMAT Practice Quiz</h1>
-    <p style="color:rgba(255,255,255,.6);font-size:17px;max-width:600px;margin:0 auto;font-family:'DM Sans',sans-serif">Test your knowledge across 30 questions — 15 Investment Banking technical and 15 GMAT quantitative.</p>
+    <p style="color:rgba(255,255,255,.6);font-size:17px;max-width:600px;margin:0 auto;font-family:'DM Sans',sans-serif">Test your knowledge across 30 questions: 15 Investment Banking technical and 15 GMAT quantitative.</p>
   </div>
 
   <!-- QUIZ WRAPPER -->
@@ -331,7 +331,7 @@ const QUIZ_QUESTIONS = [
     q: 'If the ratio of boys to girls in a class is 3:5 and there are 24 girls, how many boys are there?',
     opts: ['12','14','16','18'],
     ans: 2,
-    exp: '5 parts = 24 girls, so 1 part = 4.8. Boys = 3 × 4.8 = 14.4 ≈ 14. In a clean version: if girls = 20, boys = 12. RTD and ratio problems are heavily tested on GMAT. Here the nearest integer is 14 — but note that with 24 girls the class size is not perfectly divisible; a cleaner setup would be 20 girls giving 12 boys.'
+    exp: '5 parts = 24 girls, so 1 part = 4.8. Boys = 3 × 4.8 = 14.4 ≈ 14. In a clean version: if girls = 20, boys = 12. RTD and ratio problems are heavily tested on GMAT. Here the nearest integer is 14, but note that with 24 girls the class size is not perfectly divisible; a cleaner setup would be 20 girls giving 12 boys.'
   },
   {
     cat: 'GMAT Quant',
@@ -517,8 +517,8 @@ function quizShowResult(){
   const ratingEl=document.getElementById('quiz-rating');
   if(pct>=90){ratingEl.textContent='🏆 Excellent! Wall Street ready.';ratingEl.style.color='#10b981';}
   else if(pct>=70){ratingEl.textContent='👍 Good Job! Solid foundation.';ratingEl.style.color='#c9a84c';}
-  else if(pct>=50){ratingEl.textContent='📚 Keep Practicing — you\'re getting there.';ratingEl.style.color='#c9a84c';}
-  else{ratingEl.textContent='💪 Keep Studying — review the explanations and try again.';ratingEl.style.color='#ef4444';}
+  else if(pct>=50){ratingEl.textContent='📚 Keep Practicing. You\'re getting there.';ratingEl.style.color='#c9a84c';}
+  else{ratingEl.textContent='💪 Keep Studying. Review the explanations and try again.';ratingEl.style.color='#ef4444';}
 
   const breakdown=document.getElementById('quiz-breakdown');
   const ibTotal=quizFilter==='GMAT Quant'?0:quizQuestions.filter(q=>q.cat==='IB Technical').length;

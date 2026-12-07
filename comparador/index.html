@@ -53,7 +53,7 @@
   <div style="background:linear-gradient(135deg,var(--navy-deep) 0%,var(--navy-card) 100%);padding:64px 24px 48px;text-align:center;border-bottom:1px solid rgba(201,168,76,.2)">
     <span style="background:var(--gold);color:var(--navy-deep);font-size:11px;font-weight:900;padding:4px 12px;border-radius:20px;;font-family:'DM Sans',sans-serif">Free Tool</span>
     <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);font-weight:700;margin:16px 0 12px;line-height:1.2;color:var(--white)">MBA School Comparator</h1>
-    <p style="color:rgba(255,255,255,.6);font-size:17px;max-width:560px;margin:0 auto;font-family:'DM Sans',sans-serif">Compare two top MBA programs side by side — cost, salary, finance placement and more.</p>
+    <p style="color:rgba(255,255,255,.6);font-size:17px;max-width:560px;margin:0 auto;font-family:'DM Sans',sans-serif">Compare two top MBA programs side by side: cost, salary, finance placement and more.</p>
   </div>
 
   <!-- School selectors -->
@@ -63,7 +63,7 @@
         <label style="display:block;color:rgba(255,255,255,.5);font-size:12px;font-weight:700;;margin-bottom:8px;font-family:'DM Sans',sans-serif">School A</label>
         <div style="position:relative">
           <select id="comp-school-1" onchange="comparadorRender()" style="background:var(--navy-card);border:1px solid rgba(201,168,76,.3);border-radius:10px;color:var(--white);font-size:15px;padding:14px 18px;width:100%;cursor:pointer;font-family:'DM Sans',sans-serif;outline:none;appearance:none;-webkit-appearance:none">
-            <option value="">— Select School —</option>
+            <option value="">Select a school</option>
             <option value="harvard">Harvard Business School</option>
             <option value="wharton">Wharton (UPenn)</option>
             <option value="booth">Chicago Booth</option>
@@ -82,7 +82,7 @@
         <label style="display:block;color:rgba(255,255,255,.5);font-size:12px;font-weight:700;;margin-bottom:8px;font-family:'DM Sans',sans-serif">School B</label>
         <div style="position:relative">
           <select id="comp-school-2" onchange="comparadorRender()" style="background:var(--navy-card);border:1px solid rgba(201,168,76,.3);border-radius:10px;color:var(--white);font-size:15px;padding:14px 18px;width:100%;cursor:pointer;font-family:'DM Sans',sans-serif;outline:none;appearance:none;-webkit-appearance:none">
-            <option value="">— Select School —</option>
+            <option value="">Select a school</option>
             <option value="harvard">Harvard Business School</option>
             <option value="wharton">Wharton (UPenn)</option>
             <option value="booth">Chicago Booth</option>
@@ -109,7 +109,7 @@
     <div id="comp-empty" style="text-align:center;padding:64px 24px;color:rgba(255,255,255,.62);font-family:'DM Sans',sans-serif">
       <div style="font-size:56px;margin-bottom:20px">&#127891;</div>
       <p style="font-size:17px;margin:0 0 8px;color:rgba(255,255,255,.55)">Select two schools above to start comparing</p>
-      <p style="font-size:14px;margin:0">Cost, salary, GMAT scores, finance placement and more — all side by side.</p>
+      <p style="font-size:14px;margin:0">Cost, salary, GMAT scores, finance placement and more, all side by side.</p>
     </div>
     <!-- Table (filled by JS) -->
     <div id="comp-table" style="display:none"></div>
@@ -178,7 +178,7 @@ function comparadorRender(){
   // Validation
   if(!k1||!k2){
     empty.style.display='block';
-    empty.innerHTML='<div style="font-size:56px;margin-bottom:20px">&#127891;</div><p style="font-size:17px;margin:0 0 8px;color:rgba(255,255,255,.55)">Select two schools above to start comparing</p><p style="font-size:14px;margin:0">Cost, salary, GMAT scores, finance placement and more — all side by side.</p>';
+    empty.innerHTML='<div style="font-size:56px;margin-bottom:20px">&#127891;</div><p style="font-size:17px;margin:0 0 8px;color:rgba(255,255,255,.55)">Select two schools above to start comparing</p><p style="font-size:14px;margin:0">Cost, salary, GMAT scores, finance placement and more, all side by side.</p>';
     table.style.display='none';
     return;
   }
@@ -245,7 +245,7 @@ function comparadorRender(){
     verdictText=`${B.short} wins ${scoreB} out of 4 comparable metrics. It offers a ${B.salary>A.salary?'higher average salary ('+compFmt(B.salary)+' vs '+compFmt(A.salary)+')':'lower total cost ('+compFmt(B.cost)+' vs '+compFmt(A.cost)+')'} and a GMAT median of ${B.gmat}. ${A.short} counters with ${A.finance_pct>B.finance_pct?'a higher finance placement rate ('+A.finance_pct+'% vs '+B.finance_pct+'%)':('a class size of '+A.class_size+', offering a more intimate cohort experience')}.`;
   }else{
     verdictTitle='Too close to call';
-    verdictText=`${A.short} and ${B.short} are evenly matched across key metrics — each wins ${scoreA} comparable categories. Your decision should hinge on location preference (${A.location} vs ${B.location}), culture fit, and specific recruiter relationships in your target industry.`;
+    verdictText=`${A.short} and ${B.short} are evenly matched across key metrics: each wins ${scoreA} comparable categories. Your decision should hinge on location preference (${A.location} vs ${B.location}), culture fit, and specific recruiter relationships in your target industry.`;
   }
 
   table.innerHTML=`
@@ -269,7 +269,7 @@ function comparadorRender(){
       <p style="margin:0;color:rgba(255,255,255,.7);font-size:15px;line-height:1.7;font-family:'DM Sans',sans-serif">${verdictText}</p>
       <div style="margin-top:18px;display:flex;gap:24px;flex-wrap:wrap">
         <div style="font-family:'DM Sans',sans-serif;font-size:13px;color:rgba(255,255,255,.62)"><span style="color:var(--up);font-weight:700">Green</span> = better value for that metric</div>
-        <div style="font-family:'DM Sans',sans-serif;font-size:13px;color:rgba(255,255,255,.62)">Class size has no winner — it reflects personal fit</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:13px;color:rgba(255,255,255,.62)">Class size has no winner; it reflects personal fit</div>
       </div>
     </div>`;
 
