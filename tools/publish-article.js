@@ -63,7 +63,7 @@ edit(path.join(c.section, 'index.html'), s => s.replace(marker, marker + `
         <a href="/${c.slug}/" style="text-decoration:none;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,0.07);transition:transform 0.2s,box-shadow 0.2s;display:block" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 28px rgba(0,0,0,0.13)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 12px rgba(0,0,0,0.07)'">
           <div style="background:var(--gold);padding:4px 10px;font-size:11px;font-weight:700;color:var(--navy);display:inline-block;border-radius:0 0 6px 0">NEW</div>
           <img src="/images/${c.slug}.jpg" alt="${html(c.shortTitle)}" width="1200" height="675" loading="lazy" style="width:100%;height:180px;object-fit:cover">
-          <div style="padding:20px"><span style="font-size:11px;font-weight:700;color:var(--gold2);letter-spacing:1px;text-transform:uppercase">${html(c.cat)}</span><h2 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--navy);margin:8px 0 10px;line-height:1.4">${html(c.title)}</h2><p style="font-size:14px;color:#555;line-height:1.6;margin:0">${html(c.desc)}</p></div>
+          <div style="padding:20px"><span style="font-size:11px;font-weight:700;color:var(--gold-ink);letter-spacing:1px;text-transform:uppercase">${html(c.cat)}</span><h2 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--navy);margin:8px 0 10px;line-height:1.4">${html(c.title)}</h2><p style="font-size:14px;color:#555;line-height:1.6;margin:0">${html(c.desc)}</p></div>
         </a>
 `));
 

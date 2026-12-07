@@ -68,6 +68,20 @@ Para publicar uno: mover `index.html` a `<slug>/index.html` y `cover.jpg` a `ima
 `node tools/publish-article.js borradores/<slug>/card.json <YYYY-MM-DD>`; validar (§6.5); commit, push y
 comprobar en vivo; borrar `borradores/<slug>/`.
 
-## 8. Ritmo
+## 8. Diseño y código (plugins instalados: impeccable, hallmark, ponytail, mattpocock-skills)
+- **Antes de cada push que toque HTML/CSS**: correr el detector de impeccable y no subir si aparecen hallazgos
+  nuevos de `low-contrast`, `marquee`, `pulsing-dot`, `gradient-text` o `side-tab`:
+  `sh "$(ls -d ~/.claude/plugins/cache/impeccable/impeccable/*/skills/impeccable/scripts | head -1)/impeccable" detect --no-advisory <archivos>`
+  (línea base 2026-12-07: 214 hallazgos en todo el sitio, solo de marca: crema, eyebrows, sombras navy, focus rings).
+- Tokens de color: texto dorado sobre fondo claro usa `var(--gold-ink)` (#7D6118), nunca `--gold`/`--gold2`;
+  texto secundario `var(--text3)` (#5A6785). Blanco translúcido sobre navy: opacidad ≥ 0.6. Sin animaciones infinitas
+  decorativas, sin texto con degradado, sin glow de color.
+- Página nueva o rediseño de una sección: skill `hallmark` (o `/impeccable craft`) y revisión final con
+  `/impeccable critique` + `/impeccable audit`. Un rediseño completo del sitio se decide con el usuario.
+- Scripts (`tools/`): estilo `ponytail` (lo más simple que funcione, stdlib primero, sin abstracciones no pedidas).
+- Bugs: skill `diagnosing-bugs`; cambios de lógica: `tdd`; revisión antes de push grande: `code-review`
+  (mattpocock-skills).
+
+## 9. Ritmo
 Publicar 2–3 artículos por semana, repartidos en días distintos. No pedir revisión de AdSense hasta llevar
 4–6 semanas publicando con constancia.
